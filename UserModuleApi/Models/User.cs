@@ -20,5 +20,7 @@ namespace UserModuleApi.Models
         public int? BirthDate { get; set; }
         public bool IsActive { get; set; }
         public DateTime Created { get; set; }
+
+        // comment
     }
 }
